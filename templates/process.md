@@ -1,5 +1,6 @@
 ---
 type: process
+topic: "[[Topic - Subject]]"
 created: {{date:YYYY-MM-DD}}
 updated: {{date:YYYY-MM-DD}}
 verified: YYYY-MM-DD

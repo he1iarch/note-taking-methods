@@ -2,7 +2,7 @@
 type: meeting
 kind: status
 created: 2026-12-08
-project: "[[Cold flow test stand]]"
+parent: "[[Cold flow test stand]]"
 attendees: [me, Sam]
 goal: weekly check-in on build progress
 ---
@@ -16,7 +16,7 @@ goal: weekly check-in on build progress
 - Data (me)
     - Arduino reads the pressure transducer; flowmeter not wired yet
 - D: water only for first runs; no pressurized tank until leak checks pass
-- A: [Sam] ask club about borrowing a regulator, due 2026-12-10, shared: build log
+- A: [Sam] ask club about borrowing a regulator, due 2026-12-10, shared: build log -> done 2026-12-10, regulator borrowed
 - [x] A: schedule design review on feed line, due 2026-12-15
 
 ## Wrap-up (2 min after)

@@ -1,5 +1,6 @@
 ---
 type: resource
+topic: "[[Topic - Fluid systems]]"
 created: 2026-11-20
 updated: 2026-12-15
 ---

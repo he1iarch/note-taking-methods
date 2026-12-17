@@ -15,5 +15,5 @@ person: Sam
 
 ## 2026-12-02
 - split of work on [[Cold flow test stand]]: I take frame and data, Sam takes plumbing
-- A: [Sam] put together the fittings order, due 2026-12-05, shared: build log
+- A: [Sam] put together the fittings order, due 2026-12-05, shared: build log -> done 2026-12-05
 - Next time: fittings order status

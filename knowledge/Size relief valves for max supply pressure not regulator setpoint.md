@@ -1,5 +1,6 @@
 ---
 type: lesson
+topic: "[[Topic - Fluid systems]]"
 created: 2026-12-15
 updated: 2026-12-15
 source: "[[2026-12-15 Design review - Feed line layout]]"

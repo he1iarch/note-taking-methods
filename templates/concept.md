@@ -1,5 +1,6 @@
 ---
 type: concept
+topic: "[[Topic - Subject]]"
 created: {{date:YYYY-MM-DD}}
 updated: {{date:YYYY-MM-DD}}
 source: "[[lecture or meeting note]]"

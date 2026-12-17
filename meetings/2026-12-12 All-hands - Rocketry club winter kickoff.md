@@ -2,7 +2,7 @@
 type: meeting
 kind: all-hands
 created: 2026-12-12
-project: "[[Cold flow test stand]]"
+parent: "[[Rocketry club]]"
 attendees: [whole club]
 goal: hear plans for winter and spring
 ---
@@ -17,6 +17,6 @@ goal: hear plans for winter and spring
 
 ## Wrap-up (2 min after)
 - Summary: Club is focused on an April static fire. The new safety rule matches what we're already doing on the test stand.
-- For me: get the test stand P&ID reviewed and leak checked before January so we can book the test area
+- For me: get the [[Cold flow test stand]] P&ID reviewed and leak checked before January so we can book the test area
 - Filed: none
 - Shared: none

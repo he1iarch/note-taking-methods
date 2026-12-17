@@ -2,7 +2,7 @@
 type: meeting
 kind: status | design-review | lecture | all-hands
 created: {{date:YYYY-MM-DD}}
-project:
+parent: "[[project or area]]"
 attendees:
 goal:
 ---
@@ -21,7 +21,8 @@ goal:
 <!--
 - Type top to bottom; don't jump between sections.
 - Checkbox = I'm responsible for closing it. Tick when closed.
-- "->" = answer or resolution. Long ones: indented lines starting with "->".
+- "->" = answered, resolved or done. On others' actions, add "-> done YYYY-MM-DD" when they finish.
+- Long answers: indented lines starting with "->".
 - Issue IDs: next number from the project's `issues` field, then bump it.
 - By kind: status = per-workstream bullets, I:, A: · design review = Q:, I: · lecture = plain bullets, ?:, !: · all-hands = !:
 -->

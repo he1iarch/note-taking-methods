@@ -2,7 +2,7 @@
 type: meeting
 kind: design-review
 created: 2026-12-15
-project: "[[Cold flow test stand]]"
+parent: "[[Cold flow test stand]]"
 attendees: [me, Sam, Priya]
 goal: walk through the feed line P&ID before ordering parts
 ---

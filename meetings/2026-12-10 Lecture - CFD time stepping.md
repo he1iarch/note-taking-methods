@@ -2,7 +2,7 @@
 type: meeting
 kind: lecture
 created: 2026-12-10
-project:
+parent: "[[CFD course]]"
 attendees: [class]
 goal: understand how time step size affects stability
 ---

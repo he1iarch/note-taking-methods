@@ -3,6 +3,7 @@ type: project
 id: CFTS
 issues: 4
 status: active
+parent: "[[Rocketry club]]"
 created: 2026-11-02
 updated: 2026-12-16
 shared: club wiki build log (issues and team actions live there)
@@ -16,7 +17,7 @@ shared: club wiki build log (issues and team actions live there)
 TASK
 FROM [[]]
 WHERE !completed
-GROUP BY file.link
+SORT regexreplace(text, ".*due ([0-9]{4}-[0-9]{2}-[0-9]{2}).*", "$1") ASC
 ```
 
 ## Decisions

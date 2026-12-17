@@ -1,5 +1,6 @@
 ---
 type: resource
+topic: "[[Topic - Subject]]"
 created: {{date:YYYY-MM-DD}}
 updated: {{date:YYYY-MM-DD}}
 ---
