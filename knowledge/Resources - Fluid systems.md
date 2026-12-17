@@ -1,7 +1,8 @@
-# Resources · Fluid systems
+---
 type: resource
+created: 2026-11-20
 updated: 2026-12-15
-
+---
 ## References
 - [NIST Chemistry WebBook, fluid properties](https://webbook.nist.gov/chemistry/fluid/): density, viscosity, etc. for common fluids at any temperature and pressure
 - Swagelok Tube Fitter's Manual (PDF from swagelok.com): correct tube fitting assembly, gap gauging, remake rules

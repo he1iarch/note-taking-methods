@@ -1,7 +1,9 @@
-# Concept name
+---
 type: concept
-source: [[lecture or meeting note]]
-
+created: {{date:YYYY-MM-DD}}
+updated: {{date:YYYY-MM-DD}}
+source: "[[lecture or meeting note]]"
+---
 ## In my own words
 - 2–4 sentences, as if explaining it to a colleague
 
@@ -12,7 +14,7 @@ source: [[lecture or meeting note]]
 - a worked example or where I've seen it in practice
 
 ## Related
-- [[other concept]], [[lesson]], [[project]]
+- [[other notes]]
 
 ## Open
-- ?: things I still don't fully understand
+- [ ] ?: things I still don't fully understand

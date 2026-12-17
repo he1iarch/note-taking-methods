@@ -1,8 +1,10 @@
-# Size relief valves for max supply pressure, not regulator setpoint
+---
 type: lesson
-date: 2026-12-15
-source: [[2026-12-15 Design review - Feed line layout]]
-
+created: 2026-12-15
+updated: 2026-12-15
+source: "[[2026-12-15 Design review - Feed line layout]]"
+published:
+---
 ## What happened
 - Sized the test stand relief valve against the 100 psi regulator setpoint
 - Design review pointed out the regulator can fail open, which puts full bottle pressure downstream

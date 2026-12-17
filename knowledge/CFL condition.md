@@ -1,7 +1,9 @@
-# CFL condition
+---
 type: concept
-source: [[2026-12-10 Lecture - CFD time stepping]]
-
+created: 2026-12-10
+updated: 2026-12-10
+source: "[[2026-12-10 Lecture - CFD time stepping]]"
+---
 ## In my own words
 - The CFL number compares how far the flow moves in one time step to the size of a cell. If information crosses more than about one cell per step, an explicit scheme can't keep up and the solution blows up. So the time step is tied to both cell size and flow speed.
 
@@ -18,4 +20,4 @@ source: [[2026-12-10 Lecture - CFD time stepping]]
 - [[2026-12-10 Lecture - CFD time stepping]]
 
 ## Open
-- ?: why the multi-dimensional condition adds the terms for each direction
+- [ ] ?: why the multi-dimensional condition adds the terms for each direction

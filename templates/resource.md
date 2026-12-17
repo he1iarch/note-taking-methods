@@ -1,9 +1,9 @@
-# Resources · Domain
+---
 type: resource
-updated: YYYY-MM-DD
-
-<!-- One entry per resource: link, then one line on why it's useful. Remove what you stop using. -->
-
+created: {{date:YYYY-MM-DD}}
+updated: {{date:YYYY-MM-DD}}
+---
+<!-- Name the file "Resources - Domain". One entry per resource: link, then why it's useful. Remove what you stop using. -->
 ## References
 - [Title](link): why it's useful, what to look up there
 
